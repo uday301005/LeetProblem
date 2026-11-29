@@ -425,6 +425,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0695-max-area-of-island](https://github.com/uday301005/LeetProblem/tree/master/0695-max-area-of-island) |
 | [1267-count-servers-that-communicate](https://github.com/uday301005/LeetProblem/tree/master/1267-count-servers-that-communicate) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/uday301005/LeetProblem/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [2076-process-restricted-friend-requests](https://github.com/uday301005/LeetProblem/tree/master/2076-process-restricted-friend-requests) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/uday301005/LeetProblem/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/uday301005/LeetProblem/tree/master/2685-count-the-number-of-complete-components) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/uday301005/LeetProblem/tree/master/2812-find-the-safest-path-in-a-grid) |
@@ -459,6 +460,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/uday301005/LeetProblem/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [1928-minimum-cost-to-reach-destination-in-time](https://github.com/uday301005/LeetProblem/tree/master/1928-minimum-cost-to-reach-destination-in-time) |
+| [2076-process-restricted-friend-requests](https://github.com/uday301005/LeetProblem/tree/master/2076-process-restricted-friend-requests) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/uday301005/LeetProblem/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2685-count-the-number-of-complete-components](https://github.com/uday301005/LeetProblem/tree/master/2685-count-the-number-of-complete-components) |
 | [3108-minimum-cost-walk-in-weighted-graph](https://github.com/uday301005/LeetProblem/tree/master/3108-minimum-cost-walk-in-weighted-graph) |
