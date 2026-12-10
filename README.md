@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/uday301005/LeetProblem/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/uday301005/LeetProblem/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1994-the-number-of-good-subsets](https://github.com/uday301005/LeetProblem/tree/master/1994-the-number-of-good-subsets) |
+| [2295-replace-elements-in-an-array](https://github.com/uday301005/LeetProblem/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/uday301005/LeetProblem/tree/master/2301-match-substring-after-replacement) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/uday301005/LeetProblem/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/uday301005/LeetProblem/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -259,6 +260,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/uday301005/LeetProblem/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/uday301005/LeetProblem/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2256-minimum-average-difference](https://github.com/uday301005/LeetProblem/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/uday301005/LeetProblem/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/uday301005/LeetProblem/tree/master/2301-match-substring-after-replacement) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/uday301005/LeetProblem/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/uday301005/LeetProblem/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -582,6 +584,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1260-shift-2d-grid](https://github.com/uday301005/LeetProblem/tree/master/1260-shift-2d-grid) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/uday301005/LeetProblem/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
+| [2295-replace-elements-in-an-array](https://github.com/uday301005/LeetProblem/tree/master/2295-replace-elements-in-an-array) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/uday301005/LeetProblem/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3072-distribute-elements-into-two-arrays-ii](https://github.com/uday301005/LeetProblem/tree/master/3072-distribute-elements-into-two-arrays-ii) |
 | [3360-stone-removal-game](https://github.com/uday301005/LeetProblem/tree/master/3360-stone-removal-game) |
