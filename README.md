@@ -175,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0486-predict-the-winner](https://github.com/uday301005/LeetProblem/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/uday301005/LeetProblem/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/uday301005/LeetProblem/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/uday301005/LeetProblem/tree/master/0672-bulb-switcher-ii) |
 | [0877-stone-game](https://github.com/uday301005/LeetProblem/tree/master/0877-stone-game) |
 | [1140-stone-game-ii](https://github.com/uday301005/LeetProblem/tree/master/1140-stone-game-ii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/uday301005/LeetProblem/tree/master/1352-product-of-the-last-k-numbers) |
@@ -448,6 +449,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0301-remove-invalid-parentheses](https://github.com/uday301005/LeetProblem/tree/master/0301-remove-invalid-parentheses) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/uday301005/LeetProblem/tree/master/0329-longest-increasing-path-in-a-matrix) |
+| [0672-bulb-switcher-ii](https://github.com/uday301005/LeetProblem/tree/master/0672-bulb-switcher-ii) |
 | [0695-max-area-of-island](https://github.com/uday301005/LeetProblem/tree/master/0695-max-area-of-island) |
 | [1202-smallest-string-with-swaps](https://github.com/uday301005/LeetProblem/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/uday301005/LeetProblem/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -525,6 +527,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/uday301005/LeetProblem/tree/master/0329-longest-increasing-path-in-a-matrix) |
+| [0672-bulb-switcher-ii](https://github.com/uday301005/LeetProblem/tree/master/0672-bulb-switcher-ii) |
 | [0695-max-area-of-island](https://github.com/uday301005/LeetProblem/tree/master/0695-max-area-of-island) |
 | [1202-smallest-string-with-swaps](https://github.com/uday301005/LeetProblem/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/uday301005/LeetProblem/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -557,6 +560,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/uday301005/LeetProblem/tree/master/0672-bulb-switcher-ii) |
 | [1386-cinema-seat-allocation](https://github.com/uday301005/LeetProblem/tree/master/1386-cinema-seat-allocation) |
 | [1994-the-number-of-good-subsets](https://github.com/uday301005/LeetProblem/tree/master/1994-the-number-of-good-subsets) |
 | [2035-partition-array-into-two-arrays-to-minimize-sum-difference](https://github.com/uday301005/LeetProblem/tree/master/2035-partition-array-into-two-arrays-to-minimize-sum-difference) |
